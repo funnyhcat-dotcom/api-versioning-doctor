@@ -1,0 +1,1 @@
+{"currentVersion":"v3","query":true,"versions":[{"name":"alpha","status":"deprecated","deprecatedAt":"2026-06-01"},{"name":"alpha"}],"endpoints":[{"path":"/users","versions":["v9"],"breakingChange":true},{"path":"/old-users","status":"deprecated"}],"headers":{},"policy":{}}
